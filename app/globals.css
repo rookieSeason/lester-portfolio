@@ -454,6 +454,31 @@
   );
 }
 
+.preloader-letter {
+  position: relative;
+  display: inline-block;
+  color: var(--muted-foreground);
+}
+
+.preloader-letter::after {
+  content: attr(data-letter);
+  position: absolute;
+  inset: 0;
+  color: var(--primary);
+  clip-path: inset(100% 0 0 0);
+  animation: letter-fill 1.2s ease-in-out forwards;
+}
+
+@keyframes letter-fill {
+  from {
+    clip-path: inset(100% 0 0 0);
+  }
+
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
 /* =========================================
    DYNAMIC PAGE BACKGROUND
 ========================================= */
