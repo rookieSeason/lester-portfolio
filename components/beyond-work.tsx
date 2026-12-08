@@ -105,19 +105,19 @@ export default function BeyondWork() {
             return (
               <article
                 key={hobby.number}
-                className="group overflow-hidden rounded-4xl border border-border/60 bg-card transition-all duration-500 hover:-translate-y-1 hover:border-foreground/20 hover:shadow-xl"
+                className="group overflow-hidden rounded-4xl float-medium border border-border/60 bg-card transition-all duration-500 hover:-translate-y-1 hover:border-foreground/20 hover:shadow-xl"
                 style={{
                   animationDelay: `${index * 100}ms`,
                 }}
               >
                 {/* RECTANGULAR IMAGE */}
-                <div className="relative aspect-16/4 w-full overflow-hidden bg-muted sm:aspect-16/4">
+                <div className="relative aspect-16/4 w-full group overflow-hidden bg-muted sm:aspect-16/4">
                   <Image
                     src={hobby.image}
                     alt={hobby.title}
                     fill
                     sizes="(max-width: 768px) 100vw, 65vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
                   />
 
                   <div className="absolute inset-0 bg-linear-to-t from-black/50 to-transparent opacity-70" />
@@ -140,7 +140,7 @@ export default function BeyondWork() {
 
                     <ArrowUpRight
                       size={16}
-                      className="text-muted-foreground transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-foreground"
+                      className="text-muted-foreground group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-foreground"
                     />
                   </div>
 
