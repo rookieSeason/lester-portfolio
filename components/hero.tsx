@@ -11,11 +11,11 @@ import { ImLinkedin } from "react-icons/im";
 import { FaDiscord } from "react-icons/fa";
 
 const socials = [
-  { name: "GitHub", icon: SiGithub, url: "https://github.com/rookieSeason" },
-  { name: "LinkedIn", icon: ImLinkedin, url: "https://linkedin.com/" },
-  { name: "Facebook", icon: SiFacebook, url: "https://facebook.com/" },
-  { name: "Instagram", icon: SiInstagram, url: "https://instagram.com/" },
-  { name: "Discord", icon: FaDiscord, url: "" },
+  { name: "GitHub", icon: SiGithub, url: "*" },
+  { name: "LinkedIn", icon: ImLinkedin, url: "*" },
+  { name: "Facebook", icon: SiFacebook, url: "*" },
+  { name: "Instagram", icon: SiInstagram, url: "*" },
+  { name: "Discord", icon: FaDiscord, url: "*" },
 ];
 
 const images = [
